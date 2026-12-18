@@ -1,0 +1,5 @@
+hospital
+hospital.exe
+build/
+*.o
+*.db
